@@ -113,7 +113,7 @@ footer.page{border-top:1px solid var(--line);padding-block:24px;color:var(--mute
 
 <header class="hero">
   <div class="wrap">
-    <div class="kicker">Présidentielle française · veille au 12 novembre 2026</div>
+    <div class="kicker">Présidentielle française · veille au 3 décembre 2026</div>
     <h1>Observatoire <span>2027</span></h1>
     <p>Intentions de vote, popularité en ligne, temps de parole à l'antenne et prises de position sur X des principaux acteurs de la campagne. Chaque chiffre renvoie à sa source.</p>
     <div class="countdown" id="cd"></div>
@@ -123,6 +123,7 @@ footer.page{border-top:1px solid var(--line);padding-block:24px;color:var(--mute
 <nav class="tabs" aria-label="Rubriques">
   <div class="wrap">
     <a href="#sondages">Intentions de vote</a>
+    <a href="#lisnard">Zoom Lisnard</a>
     <a href="#second-tour">Second tour</a>
     <a href="#historique">Sondages d'hier</a>
     <a href="#reseaux">Réseaux sociaux</a>
@@ -135,15 +136,15 @@ footer.page{border-top:1px solid var(--line);padding-block:24px;color:var(--mute
 
 <section id="sondages">
   <h2>Intentions de vote au 1er tour</h2>
-  <p class="sub">Moyenne glissante sur 45 jours des enquêtes publiées (15 sondages du 29 septembre au 10 novembre 2026). Marge d'erreur type ± 2,8 points. Écart calculé par l'agrégateur sur sa période précédente.</p>
+  <p class="sub">Moyenne glissante sur 45 jours des enquêtes publiées (18 enquêtes distinctes du 17 octobre au 30 novembre 2026). Marge d'erreur type ± 2,8 points. Écart : moyenne des 30 derniers jours comparée aux 30 jours précédents.</p>
   <div class="grid">
     <div class="panel">
       <h3>Moyenne des sondages</h3>
       <div class="bars" id="avg"></div>
-      <div class="src">Source : <a href="https://votons-2027.fr/sondages" target="_blank" rel="noopener">Votons 2027</a>, agrégat Ipsos, Ifop, Harris, Elabe, OpinionWay, Cluster17, YouGov · màj 12 nov. 2026</div>
+      <div class="src">Source : <a href="https://votons-2027.fr/sondages" target="_blank" rel="noopener">Votons 2027</a>, agrégat Ipsos, Ifop, Harris, Elabe, OpinionWay, Cluster17, YouGov · màj 3 déc. 2026</div>
     </div>
     <div class="panel">
-      <h3>Dynamique des quatre premiers</h3>
+      <h3>Dynamique des cinq premiers</h3>
       <div id="trend"></div>
       <div class="legend" id="trendLegend"></div>
       <div class="src">Points : chaque sondage. Ligne : moyenne mobile sur 4 enquêtes. Source : instituts via Votons et <a href="https://en.wikipedia.org/wiki/Opinion_polling_for_the_2027_French_presidential_election" target="_blank" rel="noopener">Wikipédia</a>.</div>
@@ -152,28 +153,62 @@ footer.page{border-top:1px solid var(--line);padding-block:24px;color:var(--mute
   <div class="panel" style="margin-top:18px">
     <h3>Derniers sondages publiés</h3>
     <div class="tbl"><table id="polls"></table></div>
-    <div class="src">« — » : candidat non testé dans l'hypothèse principale. Dates = fin de terrain.</div>
+    <div class="src">« — » : candidat non testé dans l'hypothèse principale. Dates = fin de terrain. Elabe 13 nov. : Lisnard testé dans une hypothèse distincte (10,5 %).</div>
+  </div>
+</section>
+
+<section id="lisnard">
+  <h2>Zoom : David Lisnard</h2>
+  <p class="sub">Maire de Cannes, président de l'Association des maires de France, il a quitté Les Républicains en mars 2026 pour mener sa propre candidature sous l'étiquette Nouvelle Énergie. C'est la plus forte progression de l'automne.</p>
+  <div class="stats panel" style="margin-bottom:18px">
+    <div class="stat" style="--c:#8a6fd1"><span class="label">Moyenne 1er tour</span><b class="num">10,3 %</b><span>4e · +4,3 pts en 30 jours</span></div>
+    <div class="stat" style="--c:#8a6fd1"><span class="label">Meilleur sondage</span><b class="num">15 %</b><span>Ifop, 27-30 nov.</span></div>
+    <div class="stat" style="--c:#8a6fd1"><span class="label">Candidat unique droite-centre</span><b class="num">22 %</b><span>Ifop, hypothèse testée</span></div>
+    <div class="stat" style="--c:#8a6fd1"><span class="label">Duel face à Le Pen</span><b class="num">47 %</b><span>Ifop · 53 % pour Le Pen</span></div>
+  </div>
+  <div class="grid">
+    <div class="panel">
+      <h3>Ses sondages depuis la mi-octobre</h3>
+      <div id="dlTrend"></div>
+      <div class="src">De 4 % mi-octobre à 15 % fin novembre. Source : <a href="https://votons-2027.fr/candidats/lisnard/sondages" target="_blank" rel="noopener">Votons, fiche Lisnard</a></div>
+    </div>
+    <div class="panel">
+      <h3>Sur les réseaux</h3>
+      <div class="tbl"><table id="dlSocial"></table></div>
+      <p style="margin:12px 0 0;font-size:14px">11,0 millions d'interactions en 12 mois (6e sur 29), dont 67,5 % sur Instagram. 4 059 citations par les médias (9e), 210 millions de vues (5e).</p>
+      <div class="src">Relevé du 3 déc. 2026. Source : <a href="https://www.saper-vedere.eu/presidentielle/p/candidat/david-lisnard/" target="_blank" rel="noopener">Saper Vedere</a></div>
+    </div>
+    <div class="panel">
+      <h3>Ce qui porte sa campagne</h3>
+      <ul style="margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px">
+        <li>Il réclame une « grande primaire ouverte » de la droite et du centre, refusée par l'un des candidats, et exclut tout « arrangement ».</li>
+        <li>Son projet de refonte du Code du travail lui vaut des attaques de Marine Le Pen, auxquelles il répond sur X (22 nov.).</li>
+        <li>Le 25 novembre, il salue sur X « un magnifique résultat » et remercie les maires de France pour leur confiance.</li>
+        <li>Dans l'Ifop du 30 novembre, il devance Édouard Philippe (8 %) et Bruno Retailleau (3 %).</li>
+      </ul>
+      <div class="src">Sources : <a href="https://x.com/davidlisnard" target="_blank" rel="noopener">compte X de David Lisnard</a> · <a href="https://www.nicemag.fr/article/8320/presidentielle-2027-david-lisnard-a-22-dans-un-sondage-un-duel-avec-marine-le-pen-egalement-teste" target="_blank" rel="noopener">Nice Mag</a> · <a href="https://en.wikipedia.org/wiki/Opinion_polling_for_the_2027_French_presidential_election" target="_blank" rel="noopener">Wikipédia</a></div>
+    </div>
   </div>
 </section>
 
 <section id="second-tour">
   <h2>Hypothèses de second tour</h2>
-  <p class="sub">Duels testés face à Marine Le Pen. Second tour prévu le 2 mai 2027.</p>
+  <p class="sub">Derniers duels testés face à Marine Le Pen. Second tour prévu le 2 mai 2027.</p>
   <div class="grid">
     <div class="panel">
-      <h3>Harris Interactive · 3-5 nov. 2026</h3>
+      <h3>Duels les plus récents</h3>
       <div id="duels"></div>
-      <div class="src">Source : <a href="https://infodujour.fr/politique/elections/presidentielles/87930-presidentielle-le-pen-ecrase-ses-rivaux-melenchon-creuse-lecart" target="_blank" rel="noopener">Infodujour</a>, baromètre Toluna Harris Interactive pour M6/RTL</div>
+      <div class="src">Sources : <a href="https://en.wikipedia.org/wiki/Opinion_polling_for_the_2027_French_presidential_election" target="_blank" rel="noopener">Wikipédia</a> (Ifop, OpinionWay) · <a href="https://infodujour.fr/politique/elections/presidentielles/87930-presidentielle-le-pen-ecrase-ses-rivaux-melenchon-creuse-lecart" target="_blank" rel="noopener">Infodujour</a> (Harris)</div>
     </div>
     <div class="panel">
       <h3>Lecture</h3>
-      <p style="margin:0 0 10px">Marine Le Pen l'emporte dans tous les duels testés. L'écart le plus serré concerne Édouard Philippe (16 points), le plus large Jean-Luc Mélenchon (36 points).</p>
-      <p style="margin:0" class="sub">À six mois du scrutin, les intentions de vote restent fragiles : les candidatures ne sont pas toutes déclarées et l'hypothèse Bardella reste testée par certains instituts.</p>
+      <p style="margin:0 0 10px">Marine Le Pen l'emporte dans tous les duels testés. David Lisnard est désormais celui qui s'en approche le plus (6 points d'écart dans l'Ifop), devant Édouard Philippe (16 points début novembre). L'écart le plus large reste celui avec Jean-Luc Mélenchon (36 points).</p>
+      <p style="margin:0" class="sub">À quatre mois et demi du scrutin, les intentions de vote restent fragiles : les candidatures ne sont pas toutes déclarées et l'hypothèse Bardella reste testée par certains instituts.</p>
       <div class="src">Source : <a href="https://www.politiquematin.fr/presidentielle-2027-sondages-novembre-incertitudes-081126" target="_blank" rel="noopener">Politique Matin</a></div>
     </div>
     <div class="panel">
-      <h3>Effet Teddy Riner : premières mesures</h3>
-      <p style="margin:0 0 12px;font-size:14px">Candidat « ni de droite ni de gauche » depuis le 9 novembre, le judoka n'entre pas encore dans les moyennes. Les premiers chiffres varient fortement selon la question posée.</p>
+      <h3>Teddy Riner : l'effet retombe</h3>
+      <p style="margin:0 0 12px;font-size:14px">Candidat « ni de droite ni de gauche » depuis le 9 novembre, le judoka entre dans la moyenne à 2,9 % (9 sondages), loin des potentiels mesurés juste après son annonce.</p>
       <div class="bars" id="riner"></div>
       <p style="margin:12px 0 0;font-size:13.5px;color:var(--muted)">Un « potentiel » mesure qui pourrait envisager de voter pour lui, pas une intention de vote. 70 % des Français ont une bonne opinion de lui.</p>
       <div class="src">Sources : <a href="https://www.sudradio.fr/sud-radio/presidentielle-2027-22-des-electeurs-prets-a-voter-pour-teddy-riner" target="_blank" rel="noopener">Sud Radio</a> (Ifop-Fiducial, 9-10 nov.) · <a href="https://www.i24news.tv/fr/actu/france/artc-presidentielle-2027-22-des-sympathisants-de-lfi-envisagent-de-voter-pour-teddy-riner" target="_blank" rel="noopener">i24NEWS</a> (Harris) · <a href="https://entrevue.fr/politique/presidentielle-2027/presidentielle-2027-teddy-riner-a-22-ou-a-2-ce-que-revelent-reellement/" target="_blank" rel="noopener">Entrevue</a> (Cluster17) · <a href="https://www.cnews.fr/france/2026-11-10/teddy-riner-avant-sa-candidature-combien-valait-le-judoka-dans-les-sondages-pour" target="_blank" rel="noopener">CNews</a> (Verian)</div>
@@ -223,28 +258,28 @@ footer.page{border-top:1px solid var(--line);padding-block:24px;color:var(--mute
 
 <section id="reseaux">
   <h2>Popularité sur les réseaux sociaux</h2>
-  <p class="sub">Engagement (j'aime, commentaires, partages) sur les comptes officiels des candidats, sur 12 mois (9 nov. 2025 – 8 nov. 2026), et popularité mesurée par sondage.</p>
+  <p class="sub">Engagement (j'aime, commentaires, partages) sur les comptes officiels des candidats, sur 12 mois (jusqu'au 2 déc. 2026), et popularité mesurée par sondage.</p>
   <div class="stats panel" style="margin-bottom:18px">
-    <div class="stat" style="--c:#c8402e"><span class="label">1er en engagement</span><b class="num">19,6 %</b><span>Mélenchon · 49,5 M interactions</span></div>
-    <div class="stat" style="--c:#0f2d6b"><span class="label">2e</span><b class="num">16,3 %</b><span>Bardella</span></div>
-    <div class="stat" style="--c:#263a7a"><span class="label">3e</span><b class="num">14,9 %</b><span>Le Pen · 37,5 M interactions</span></div>
-    <div class="stat" style="--c:#8a6fd1"><span class="label">Plus forte croissance</span><b class="num">+21,2 %</b><span>Lisnard, abonnés depuis juin</span></div>
+    <div class="stat" style="--c:#c8402e"><span class="label">1er en engagement</span><b class="num">22,5 %</b><span>Mélenchon · 57,1 M interactions</span></div>
+    <div class="stat" style="--c:#0f2d6b"><span class="label">2e</span><b class="num">15,9 %</b><span>Bardella</span></div>
+    <div class="stat" style="--c:#263a7a"><span class="label">3e</span><b class="num">15,1 %</b><span>Le Pen</span></div>
+    <div class="stat" style="--c:#8a6fd1"><span class="label">Plus forte croissance</span><b class="num">+28,1 %</b><span>Lisnard, abonnés X depuis juin</span></div>
   </div>
   <div class="grid">
     <div class="panel">
       <h3>Abonnés par réseau</h3>
       <div class="tbl"><table id="followers"></table></div>
-      <div class="src">Relevé du 9 nov. 2026. Évolution X et TikTok depuis le 15 juin 2026. Source : <a href="https://www.saper-vedere.eu/presidentielle/p/presidentielle-candidats/rapport/" target="_blank" rel="noopener">Saper Vedere</a></div>
+      <div class="src">Relevé du 3 déc. 2026. Évolution X, TikTok et Instagram depuis le 15 juin, YouTube depuis le 1er oct. n.c. : non calculée. Source : <a href="https://www.saper-vedere.eu/presidentielle/p/presidentielle-candidats/rapport/" target="_blank" rel="noopener">Saper Vedere</a></div>
     </div>
     <div class="panel">
-      <h3>Croissance des abonnés (X + Instagram + TikTok)</h3>
+      <h3>Croissance des abonnés depuis juin</h3>
       <div class="bars" id="growth"></div>
-      <div class="src">Du 15 juin au 9 nov. 2026. Source : Saper Vedere</div>
+      <div class="src">Du 15 juin au 3 déc. 2026, X + Instagram + TikTok. Pour Lisnard, seul X est mesurable. Source : Saper Vedere</div>
     </div>
     <div class="panel">
       <h3>Citations par les journalistes et médias</h3>
       <div class="bars" id="cites"></div>
-      <div class="src">Nombre de posts citant le candidat, 12 mois. Sur 30 jours, Mélenchon (2 367) passe devant Le Pen (2 325). Source : Saper Vedere</div>
+      <div class="src">Nombre de posts citant le candidat, 12 mois jusqu'au 2 déc. 2026. Source : Saper Vedere</div>
     </div>
     <div class="panel">
       <h3>Cote de popularité · novembre 2026</h3>
@@ -255,14 +290,15 @@ footer.page{border-top:1px solid var(--line);padding-block:24px;color:var(--mute
   <div class="panel" style="margin-top:18px">
     <h3>Part de l'engagement par bloc politique</h3>
     <div id="blocs"></div>
-    <div class="src">12 mois, 35 candidats. Source : Saper Vedere</div>
+    <div class="src">12 mois jusqu'au 8 nov. 2026, 35 candidats. Source : Saper Vedere</div>
   </div>
 </section>
 
 <section id="temps-parole">
   <h2>Temps de parole à l'antenne</h2>
   <p class="sub">L'Arcom publie un bilan trimestriel à partir des relevés mensuels des chaînes. Le bilan juillet-septembre 2026 n'est pas encore publié ; voici les relevés connus sur l'exposition de nuit, au cœur du débat.</p>
-  <div class="note" style="margin-bottom:18px"><b>Nouvelle règle depuis le 1er octobre 2026 :</b> les interventions diffusées entre minuit et 5h59 ne comptent plus dans le temps de parole. Décision du collège de l'Arcom du 30 juin 2026, prise après la mise en demeure de Radio France (10 juin) et celles visant CNews.</div>
+  <div class="note" style="margin-bottom:12px"><b>Nouvelle règle depuis le 1er octobre 2026 :</b> les interventions diffusées entre minuit et 5h59 ne comptent plus dans le temps de parole. Décision du collège de l'Arcom du 30 juin 2026, prise après la mise en demeure de Radio France (10 juin) et celles visant CNews.</div>
+  <div class="note" style="margin-bottom:18px"><b>Recommandation présidentielle du 4 novembre 2026 :</b> à partir du 4 janvier 2027, télés et radios doivent assurer une <b>équité</b> des temps de parole entre candidats, puis une stricte <b>égalité</b> dès l'ouverture de la campagne officielle le 5 avril. Certains créateurs de contenus (chaînes qualifiées de médias audiovisuels à la demande) sont aussi concernés. <a href="https://www.arcom.fr/se-documenter/espace-juridique/decisions/recommandation-du-4-novembre-2026-de-larcom-aux-services-de-communication-audiovisuelle-en-vue-de-lelection-du-president-de-la-republique" target="_blank" rel="noopener">Texte de l'Arcom</a></div>
   <div class="grid">
     <div class="panel">
       <h3>Part du temps de parole diffusée la nuit</h3>
@@ -281,7 +317,8 @@ footer.page{border-top:1px solid var(--line);padding-block:24px;color:var(--mute
         <tr><th>Période</th><th>Contenu</th></tr>
         <tr><td>Juil. – sept. 2026</td><td style="text-align:left">Bilan trimestriel, toutes chaînes</td></tr>
         <tr><td>Oct. – déc. 2026</td><td style="text-align:left">1er bilan sans la nuit</td></tr>
-        <tr><td>Campagne 2027</td><td style="text-align:left">Relevés par candidat (équité puis égalité)</td></tr>
+        <tr><td>Dès le 4 janv. 2027</td><td style="text-align:left">Relevés par candidat, équité</td></tr>
+        <tr><td>Dès le 5 avr. 2027</td><td style="text-align:left">Campagne officielle, égalité</td></tr>
       </table></div>
       <div class="src">Données officielles : <a href="https://www.arcom.fr/temps-parole" target="_blank" rel="noopener">arcom.fr/temps-parole</a></div>
     </div>
@@ -290,17 +327,17 @@ footer.page{border-top:1px solid var(--line);padding-block:24px;color:var(--mute
 
 <section id="tweets">
   <h2>Ce qu'ils publient sur X</h2>
-  <p class="sub">Prises de position marquantes des derniers jours, telles que rapportées par l'AFP et la presse. Les citations entre guillemets sont exactes ; les autres messages sont résumés. Cliquez pour lire les comptes originaux.</p>
+  <p class="sub">Prises de position marquantes des dernières semaines, relevées sur X ou rapportées par l'AFP et la presse. Les citations entre guillemets sont exactes (« … » signale un message coupé) ; les autres messages sont résumés. Cliquez pour lire les originaux.</p>
   <div class="feed" id="feed"></div>
   <h3 style="font:700 17px var(--display);margin:28px 0 12px">Comptes à suivre</h3>
   <div class="accounts" id="accounts"></div>
-  <div class="src">Abonnés X relevés le 9 nov. 2026 (Saper Vedere) pour Le Pen et Mélenchon ; non relevés pour les autres.</div>
+  <div class="src">Abonnés X relevés le 3 déc. 2026 (Saper Vedere) pour Le Pen, Mélenchon et Lisnard ; non relevés pour les autres.</div>
 </section>
 
 </main>
 
 <footer class="page">
-  <div class="wrap">Page de veille mise à jour le 12 novembre 2026 à partir de sources publiques. Les sondages sont des photographies de l'opinion, pas des prévisions. Premier tour : 18 avril 2027 · second tour : 2 mai 2027.</div>
+  <div class="wrap">Page de veille mise à jour le 3 décembre 2026 à partir de sources publiques. Les sondages sont des photographies de l'opinion, pas des prévisions. Premier tour : 18 avril 2027 · second tour : 2 mai 2027.</div>
 </footer>
 
 <script>
@@ -311,7 +348,7 @@ const fmt=(n,d=1)=>n.toLocaleString("fr-FR",{minimumFractionDigits:d,maximumFrac
 (function(){
   const now=new Date(), t1=new Date("2027-04-18"), t2=new Date("2027-05-02");
   const d=x=>Math.max(0,Math.ceil((x-now)/864e5));
-  document.getElementById("cd").innerHTML=`<div><b>${d(t1)}</b>jours avant le 1er tour</div><div><b>${d(t2)}</b>jours avant le 2nd tour</div><div><b>15</b>sondages en 45 jours</div>`;
+  document.getElementById("cd").innerHTML=`<div><b>${d(t1)}</b>jours avant le 1er tour</div><div><b>${d(t2)}</b>jours avant le 2nd tour</div><div><b>18</b>sondages en 45 jours</div>`;
 })();
 
 function bars(id,rows,{max,unit="%",dec=1}={}){
@@ -323,38 +360,65 @@ function bars(id,rows,{max,unit="%",dec=1}={}){
 }
 
 bars("avg",[
- {n:"Marine Le Pen",p:"RN",v:33.3,d:-3.3,c:C.LP},{n:"Jean-Luc Mélenchon",p:"LFI",v:17.5,d:.1,c:C.JLM},
- {n:"Édouard Philippe",p:"Horizons",v:12.8,d:-4.6,c:C.EP},{n:"Raphaël Glucksmann",p:"PP",v:11.6,d:2.2,c:C.RG},
- {n:"David Lisnard",p:"NE",v:7.4,d:.5,c:C.DL},{n:"Bruno Retailleau",p:"LR",v:5.9,d:-2.2,c:C.BR},
- {n:"Gabriel Attal",p:"RE",v:5.0,d:-7.1,c:C.GA},
- {n:"Éric Zemmour",p:"REC",v:3.7,d:-1.1,c:C.EZ},{n:"Marine Tondelier",p:"LE",v:2.5,d:-1.4,c:C.MT},
- {n:"Dominique de Villepin",p:"LFH",v:2.5,c:C.DV},{n:"Fabien Roussel",p:"PCF",v:1.9,d:-.4,c:C.FR},
- {n:"Nicolas Dupont-Aignan",p:"DLF",v:1.8,d:-.2,c:C.NDA},{n:"Nathalie Arthaud",p:"LO",v:.7,c:C.NA},
- {n:"François Ruffin",p:"Debout !",v:.3,d:-.2,c:C.FRu}],{max:40});
+ {n:"Marine Le Pen",p:"RN",v:32.5,d:-1.9,c:C.LP},{n:"Jean-Luc Mélenchon",p:"LFI",v:17.8,d:.8,c:C.JLM},
+ {n:"Édouard Philippe",p:"Horizons",v:10.7,d:-4.1,c:C.EP},{n:"David Lisnard",p:"NE",v:10.3,d:4.3,c:C.DL},
+ {n:"Raphaël Glucksmann",p:"PP",v:10.3,d:-2.7,c:C.RG},{n:"Gabriel Attal",p:"RE",v:5.2,d:-3.0,c:C.GA},
+ {n:"Bruno Retailleau",p:"LR",v:5.1,d:-1.5,c:C.BR},{n:"Éric Zemmour",p:"REC",v:3.1,d:-1.4,c:C.EZ},
+ {n:"Teddy Riner",p:"SE",v:2.9,c:"#2c8c6e"},{n:"Marine Tondelier",p:"LE",v:2.1,d:-.7,c:C.MT},
+ {n:"Dominique de Villepin",p:"LFH",v:1.9,d:.7,c:C.DV},{n:"Fabien Roussel",p:"PCF",v:1.7,d:-.4,c:C.FR},
+ {n:"Nicolas Dupont-Aignan",p:"DLF",v:1.6,d:-.1,c:C.NDA},{n:"Natacha Polony",v:1.5,d:-.1,c:"#9a7aa0"},
+ {n:"François Asselineau",p:"UPR",v:1.3,c:"#6f7f6a"},{n:"Karim Bouamrane",v:1.0,c:"#c98ba6"},
+ {n:"Nathalie Arthaud",p:"LO",v:.7,d:.1,c:C.NA}],{max:40});
 
 // Sondages
+// [date, institut, n, Le Pen, Mélenchon, Philippe, Glucksmann, Lisnard]
 const P=[
- ["2026-11-10","Cluster17",1242,27,19,8,8],["2026-11-05","Harris Interactive",2101,34,19,12,11],["2026-10-29","Ifop",1501,35,18,9.5,10],
- ["2026-10-22","Cluster17",3000,33,18.5,16,13],["2026-10-22","Ipsos",1500,33.5,17,13,13],
- ["2026-10-22","OpinionWay",973,36,16,12,13],["2026-10-21","Harris Interactive",2094,33,17,15,12],
- ["2026-10-19","Ifop",1928,36,16.5,12,13.5],["2026-10-16","Elabe",1701,32.5,15,16.5,15.5],
- ["2026-10-15","Cluster17",1263,31,18,17,11],["2026-10-15","YouGov",1094,36,15,10,12],
- ["2026-10-14","Ifop",1525,32,16,13,11.5],["2026-10-14","OpinionWay",1043,35,14,12,13],
- ["2026-10-08","Harris Interactive",2004,37,19,null,7],["2026-09-29","Ifop",1597,32,15,16,11]];
+ ["2026-11-30","Ifop",1690,34,17,8,8,15],["2026-11-26","Cluster17",1534,28.5,20,8,9,10],
+ ["2026-11-26","OpinionWay",912,33,16,8,10,12],["2026-11-19","Harris Interactive",2088,31,18,9,11,11],
+ ["2026-11-17","YouGov",952,32,19,8,9,9],["2026-11-16","Ifop",1690,32,17,10,8,8],
+ ["2026-11-13","Elabe",1391,33,17,15,13.5,null],["2026-11-12","OpinionWay",964,31,16,12,10,9],
+ ["2026-11-10","Cluster17",1242,27,19,8,8,8],["2026-11-10","OpinionWay",982,34,17,null,11,10],
+ ["2026-11-05","Harris Interactive",2101,34,19,12,11,9],["2026-11-04","Ifop",1834,37,18,19,13,14],
+ ["2026-10-29","Ifop",1501,35,18,9.5,10,7],
+ ["2026-10-22","Cluster17",3000,33,18.5,16,13,8],["2026-10-22","Ipsos",1500,33.5,17,13,13,6.5],
+ ["2026-10-22","OpinionWay",973,36,16,12,13,6],["2026-10-21","Harris Interactive",2094,33,17,15,12,7],
+ ["2026-10-19","Ifop",1928,36,16.5,12,13.5,null],["2026-10-16","Elabe",1701,32.5,15,16.5,15.5,5.5],
+ ["2026-10-15","Cluster17",1263,31,18,17,11,7],["2026-10-15","YouGov",1094,36,15,10,12,4],
+ ["2026-10-14","Ifop",1525,32,16,13,11.5,6],["2026-10-14","OpinionWay",1043,35,14,12,13,4],
+ ["2026-10-08","Harris Interactive",2004,37,19,null,7,null],["2026-09-29","Ifop",1597,32,15,16,11,null]];
 const cell=v=>v==null?"—":fmt(v,v%1?1:0);
-document.getElementById("polls").innerHTML=`<tr><th>Date</th><th>Institut</th><th>Échant.</th><th>Le Pen</th><th>Mélenchon</th><th>Philippe</th><th>Glucksmann</th></tr>`+
- P.map(r=>`<tr><td>${new Date(r[0]).toLocaleDateString("fr-FR",{day:"numeric",month:"short"})}</td><td>${r[1]}</td><td>${r[2].toLocaleString("fr-FR")}</td><td class="lead">${cell(r[3])}</td><td>${cell(r[4])}</td><td>${cell(r[5])}</td><td>${cell(r[6])}</td></tr>`).join("");
+document.getElementById("polls").innerHTML=`<tr><th>Date</th><th>Institut</th><th>Échant.</th><th>Le Pen</th><th>Mélenchon</th><th>Philippe</th><th>Glucksmann</th><th>Lisnard</th></tr>`+
+ P.map(r=>`<tr><td>${new Date(r[0]).toLocaleDateString("fr-FR",{day:"numeric",month:"short"})}</td><td>${r[1]}</td><td>${r[2].toLocaleString("fr-FR")}</td><td class="lead">${cell(r[3])}</td><td>${cell(r[4])}</td><td>${cell(r[5])}</td><td>${cell(r[6])}</td><td>${cell(r[7])}</td></tr>`).join("");
+
+// Zoom Lisnard : historique Votons
+(function(){
+  const L=[["2026-10-14",6],["2026-10-14",4],["2026-10-15",4],["2026-10-15",7],["2026-10-16",5.5],["2026-10-21",7],["2026-10-22",6.5],["2026-10-22",8],["2026-10-22",6],["2026-10-29",7],["2026-11-04",14],["2026-11-05",9],["2026-11-10",10],["2026-11-10",8],["2026-11-12",9],["2026-11-13",10.5],["2026-11-16",8],["2026-11-17",9],["2026-11-19",11],["2026-11-26",10],["2026-11-26",12],["2026-11-30",15]];
+  const W=520,H=220,m={l:30,r:14,t:12,b:26},d0=+new Date("2026-10-10"),d1=+new Date("2026-12-04");
+  const x=d=>m.l+(new Date(d)-d0)/(d1-d0)*(W-m.l-m.r), y=v=>m.t+(1-v/20)*(H-m.t-m.b);
+  let g="";[0,5,10,15,20].forEach(v=>g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${m.l-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`);
+  ["2026-10-15","2026-11-01","2026-11-15","2026-12-01"].forEach(d=>g+=`<text x="${x(d)}" y="${H-6}" text-anchor="middle">${new Date(d).toLocaleDateString("fr-FR",{day:"numeric",month:"short"})}</text>`);
+  const ma=L.map((p,k)=>{const w=L.slice(Math.max(0,k-3),k+1);return [p[0],w.reduce((s,q)=>s+q[1],0)/w.length]});
+  g+=`<path d="M${x(ma[0][0])} ${y(0)} ${ma.map(p=>"L"+x(p[0]).toFixed(1)+" "+y(p[1]).toFixed(1)).join(" ")} L${x(ma[ma.length-1][0])} ${y(0)}Z" fill="${C.DL}" fill-opacity=".12"/>`;
+  L.forEach(p=>g+=`<circle cx="${x(p[0])}" cy="${y(p[1])}" r="3.5" fill="${C.DL}" fill-opacity=".45"/>`);
+  g+=`<path d="${ma.map((p,k)=>(k?"L":"M")+x(p[0]).toFixed(1)+" "+y(p[1]).toFixed(1)).join(" ")}" fill="none" stroke="${C.DL}" stroke-width="2.5"/>`;
+  const l=L[L.length-1]; g+=`<circle cx="${x(l[0])}" cy="${y(l[1])}" r="5" fill="${C.DL}" stroke="var(--surface)" stroke-width="2"/><text x="${x(l[0])-8}" y="${y(l[1])+4}" text-anchor="end" style="fill:var(--ink);font-weight:500">15 %</text>`;
+  document.getElementById("dlTrend").innerHTML=`<div style="overflow-x:auto"><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Intentions de vote pour David Lisnard depuis octobre">${g}</svg></div>`;
+  document.getElementById("dlSocial").innerHTML=`<tr><th>Réseau</th><th>Abonnés</th><th>Évolution</th></tr>`+
+   [["Instagram",709246,"n.c."],["X",238233,"+28,1 % depuis juin"],["Facebook",159000,"n.c."],["YouTube",40300,"+174 % depuis oct."],["TikTok",8683,"n.c."]]
+   .map(r=>`<tr><td>${r[0]}</td><td>${r[1].toLocaleString("fr-FR")}</td><td><span class="delta ${r[2]==="n.c."?"":"up"}">${r[2]}</span></td></tr>`).join("")+
+   `<tr><td class="lead">Total</td><td class="lead">1 155 462</td><td></td></tr>`;
+})();
 
 // Graphique de tendance
 (function(){
-  const S=[["Le Pen",3,C.LP],["Mélenchon",4,C.JLM],["Philippe",5,C.EP],["Glucksmann",6,C.RG]];
+  const S=[["Le Pen",3,C.LP],["Mélenchon",4,C.JLM],["Philippe",5,C.EP],["Glucksmann",6,C.RG],["Lisnard",7,C.DL]];
   const W=560,H=260,m={l:34,r:14,t:12,b:26};
-  const d0=+new Date("2026-09-26"),d1=+new Date("2026-11-13");
+  const d0=+new Date("2026-09-26"),d1=+new Date("2026-12-04");
   const x=d=>m.l+(new Date(d)-d0)/(d1-d0)*(W-m.l-m.r), y=v=>m.t+(1-v/40)*(H-m.t-m.b);
   const sorted=[...P].sort((a,b)=>a[0]<b[0]?-1:1);
   let g="";
   [0,10,20,30,40].forEach(v=>g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${m.l-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`);
-  ["2026-10-01","2026-10-15","2026-11-01"].forEach(d=>g+=`<text x="${x(d)}" y="${H-6}" text-anchor="middle">${new Date(d).toLocaleDateString("fr-FR",{day:"numeric",month:"short"})}</text>`);
+  ["2026-10-01","2026-10-15","2026-11-01","2026-11-15","2026-12-01"].forEach(d=>g+=`<text x="${x(d)}" y="${H-6}" text-anchor="middle">${new Date(d).toLocaleDateString("fr-FR",{day:"numeric",month:"short"})}</text>`);
   S.forEach(([n,i,c])=>{
     const pts=sorted.filter(r=>r[i]!=null);
     pts.forEach(r=>g+=`<circle cx="${x(r[0])}" cy="${y(r[i])}" r="3" fill="${c}" fill-opacity=".35"/>`);
@@ -362,18 +426,19 @@ document.getElementById("polls").innerHTML=`<tr><th>Date</th><th>Institut</th><t
     g+=`<path d="${ma.map((p,k)=>(k?"L":"M")+x(p[0]).toFixed(1)+" "+y(p[1]).toFixed(1)).join(" ")}" fill="none" stroke="${c}" stroke-width="2.5" stroke-linejoin="round"/>`;
     const last=ma[ma.length-1]; g+=`<circle cx="${x(last[0])}" cy="${y(last[1])}" r="4.5" fill="${c}" stroke="var(--surface)" stroke-width="2"/>`;
   });
-  document.getElementById("trend").innerHTML=`<div style="overflow-x:auto"><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Évolution des intentions de vote des quatre premiers candidats">${g}</svg></div>`;
+  document.getElementById("trend").innerHTML=`<div style="overflow-x:auto"><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Évolution des intentions de vote des cinq premiers candidats">${g}</svg></div>`;
   document.getElementById("trendLegend").innerHTML=S.map(([n,,c])=>`<span><i style="background:${c}"></i>${n}</span>`).join("");
 })();
 
 // Teddy Riner
 bars("riner",[
  {n:"Potentiel · Ifop-Fiducial",v:22,c:"#2c8c6e"},{n:"Potentiel · Harris",v:10,c:"#2c8c6e"},
- {n:"Intention · Verian",v:3,c:"#1a5c48"},{n:"Intention · Cluster17",v:2,c:"#1a5c48"}],{max:30,dec:0});
+ {n:"Intention · Verian",v:3,c:"#1a5c48"},{n:"Intention · Cluster17",v:2,c:"#1a5c48"},
+ {n:"Moyenne Votons · 3 déc.",v:2.9,c:"#1a5c48"}],{max:30,dec:0});
 
 // Duels
-document.getElementById("duels").innerHTML=[["Édouard Philippe",42,C.EP],["Raphaël Glucksmann",40,C.RG],["Jean-Luc Mélenchon",32,C.JLM]].map(([n,v,c])=>`
- <div class="duel"><div class="row"><span>${n}</span><span>Marine Le Pen</span></div>
+document.getElementById("duels").innerHTML=[["David Lisnard","Ifop · 27-30 nov.",47,C.DL],["David Lisnard","OpinionWay · 25-26 nov.",45,C.DL],["Édouard Philippe","Harris · 3-5 nov.",42,C.EP],["Raphaël Glucksmann","Harris · 3-5 nov.",40,C.RG],["Jean-Luc Mélenchon","Harris · 3-5 nov.",32,C.JLM]].map(([n,s,v,c])=>`
+ <div class="duel"><div class="row"><span>${n} <small style="color:var(--muted);font:11px var(--mono)">${s}</small></span><span>Marine Le Pen</span></div>
  <div class="split"><div style="width:${v}%;background:${c}">${v} %</div><div style="width:${100-v}%;background:${C.LP}">${100-v} %</div></div></div>`).join("");
 
 // Historique sondages vs résultats
@@ -435,21 +500,25 @@ drawDumb(2022);
 })();
 
 // Réseaux
-document.getElementById("followers").innerHTML=`<tr><th>Réseau</th><th></th><th>Le Pen</th><th>Mélenchon</th></tr>`+
- [["X","",3049955,"+1,3 %",2732871,"+1,9 %"],["TikTok","",1667356,"+8,3 %",3272331,"+14,1 %"],["Instagram","",917521,"+17,1 %",1237961,"n.c."],["YouTube","",226000,"+5,1 %",1320000,"+3,1 %"]]
- .map(r=>`<tr><td>${r[0]}</td><td></td><td>${r[2].toLocaleString("fr-FR")} <span class="delta up">${r[3]}</span></td><td>${r[4].toLocaleString("fr-FR")} <span class="delta ${r[5]==="n.c."?"":"up"}">${r[5]}</span></td></tr>`).join("")+
- `<tr><td class="lead">Total</td><td></td><td class="lead">5 860 832</td><td class="lead">8 600 118</td></tr>`;
-bars("growth",[
- {n:"David Lisnard",v:21.2,c:C.DL},{n:"Nathalie Arthaud",v:18.8,c:C.NA},{n:"Jean-Luc Mélenchon",v:8.2,c:C.JLM},
- {n:"Fabien Roussel",v:7.1,c:C.FR},{n:"Bruno Retailleau",v:6.2,c:C.BR},{n:"Marine Le Pen",v:5.6,c:C.LP},
- {n:"Marine Tondelier",v:5.1,c:C.MT},{n:"Éric Zemmour",v:4.0,c:C.EZ},{n:"Jordan Bardella",v:2.5,c:C.JB},
- {n:"Édouard Philippe",v:1.1,c:C.EP},{n:"Gabriel Attal",v:-.4,c:C.GA},{n:"François Ruffin",v:-.8,c:C.FRu}].map(r=>({...r,v:Math.max(r.v,0),raw:r.v})),{max:22});
-// afficher les valeurs négatives réelles
-document.querySelectorAll("#growth .bar").forEach((b,i)=>{const raw=[21.2,18.8,8.2,7.1,6.2,5.6,5.1,4.0,2.5,1.1,-.4,-.8][i];b.querySelector(".val").textContent=(raw>0?"+":"")+fmt(raw)+" %";if(raw<0)b.querySelector(".val").classList.add("down")});
+(function(){
+  const fl=(v,d)=>`${v.toLocaleString("fr-FR")} <span class="delta ${d==="n.c."?"":"up"}">${d}</span>`;
+  const R=[["X",[3051077,"+1,3 %"],[2756061,"+2,8 %"],[238233,"+28,1 %"]],["TikTok",[1696372,"+10,1 %"],[3362914,"+17,3 %"],[8683,"n.c."]],
+   ["Instagram",[927007,"+18,3 %"],[1338928,"n.c."],[709246,"n.c."]],["Facebook",[2200000,"n.c."],[2100000,"n.c."],[159000,"n.c."]],
+   ["YouTube",[235000,"+9,3 %"],[1340000,"+4,7 %"],[40300,"+174 %"]]];
+  document.getElementById("followers").innerHTML=`<tr><th>Réseau</th><th>Le Pen</th><th>Mélenchon</th><th>Lisnard</th></tr>`+
+   R.map(r=>`<tr><td>${r[0]}</td>${r.slice(1).map(c=>`<td>${fl(c[0],c[1])}</td>`).join("")}</tr>`).join("")+
+   `<tr><td class="lead">Total</td><td class="lead">8 109 456</td><td class="lead">10 897 903</td><td class="lead">1 155 462</td></tr>`;
+})();
+const G=[["David Lisnard",28.1,C.DL],["Nathalie Arthaud",21.2,C.NA],["Jean-Luc Mélenchon",10.3,C.JLM],["Fabien Roussel",8.7,C.FR],
+ ["Bruno Retailleau",6.9,C.BR],["Marine Tondelier",6.8,C.MT],["Marine Le Pen",6.4,C.LP],["Éric Zemmour",4.3,C.EZ],
+ ["Jordan Bardella",2.9,C.JB],["Édouard Philippe",1.1,C.EP],["François Ruffin",-.3,C.FRu],["Gabriel Attal",-.6,C.GA]];
+bars("growth",G.map(([n,v,c])=>({n,v:Math.max(v,0),c})),{max:30});
+document.querySelectorAll("#growth .bar").forEach((b,i)=>{const raw=G[i][1];b.querySelector(".val").textContent=(raw>0?"+":"")+fmt(raw)+"\u202f%";if(raw<0)b.querySelector(".val").classList.add("down")});
 bars("cites",[
- {n:"Marine Le Pen",v:14405,c:C.LP},{n:"Jean-Luc Mélenchon",v:12275,c:C.JLM},{n:"Jordan Bardella",v:10667,c:C.JB},
- {n:"Gabriel Attal",v:5796,c:C.GA},{n:"Édouard Philippe",v:5784,c:C.EP},{n:"Raphaël Glucksmann",v:5484,c:C.RG},
- {n:"Bruno Retailleau",v:5381,c:C.BR},{n:"Gérald Darmanin",v:4341,c:"#7a8fb0"}],{unit:"n"});
+ {n:"Marine Le Pen",v:16743,c:C.LP},{n:"Jean-Luc Mélenchon",v:14824,c:C.JLM},{n:"Jordan Bardella",v:10967,c:C.JB},
+ {n:"Édouard Philippe",v:7111,c:C.EP},{n:"Gabriel Attal",v:6448,c:C.GA},{n:"Raphaël Glucksmann",v:6204,c:C.RG},
+ {n:"Bruno Retailleau",v:5850,c:C.BR},{n:"Gérald Darmanin",v:4090,c:"#7a8fb0"},{n:"David Lisnard",v:4059,c:C.DL},
+ {n:"Marine Tondelier",v:3056,c:C.MT}],{unit:"n"});
 bars("pop",[{n:"Marine Le Pen",v:35,d:1,c:C.LP},{n:"Jordan Bardella",v:32,d:2,c:C.JB},{n:"Jean-Luc Mélenchon",v:26,c:C.JLM},
  {n:"Raphaël Glucksmann",v:22,c:C.RG},{n:"François Ruffin",v:22,c:C.FRu}],{max:40,dec:0});
 (function(){
@@ -465,6 +534,15 @@ bars("day",[{n:"franceinfo",v:9.5,c:C.LP},{n:"France Inter",v:9,c:C.LP},{n:"Inte
 
 // Fil X
 const F=[
+ {i:"DL",n:"David Lisnard",h:"@davidlisnard",c:C.DL,d:"fin nov. 2026",q:true,
+  t:"« Je plaide depuis des mois pour une grande primaire ouverte. Elle est toujours refusée par un des candidats. Aucun autre système de départage démocratique n'a été proposé. »",
+  ctx:"Primaire de la droite et du centre",s:"https://x.com/davidlisnard/status/2127542212552753419"},
+ {i:"DL",n:"David Lisnard",h:"@davidlisnard",c:C.DL,d:"25 nov. 2026",q:true,
+  t:"« Je remercie chaleureusement tous les maires de France pour leur confiance. C'est un magnifique résultat… »",
+  ctx:"Vote des maires de France",s:"https://x.com/davidlisnard/status/2125568213916307885"},
+ {i:"DL",n:"David Lisnard",h:"@davidlisnard",c:C.DL,d:"nov. 2026",q:true,
+  t:"« C'est étonnant comme Marine Le Pen est si fébrile alors qu'elle est haute dans les sondages, et comme elle raconte n'importe quoi me concernant… »",
+  ctx:"Réponse à Marine Le Pen sur le Code du travail",s:"https://x.com/davidlisnard/status/2124512398664994855"},
  {i:"JLM",n:"Jean-Luc Mélenchon",h:"@JLMelenchon",c:C.JLM,d:"7 nov. 2026",q:true,
   t:"« Pour une autoproclamée “patriote”, elle commence par dire son opposition à une tradition française depuis le XVIe siècle : le droit du sol. »",
   ctx:"Réponse à Marine Le Pen",s:"https://fr.qz.com/marine-pen-programme-lfi-demantelement-melenchon-philippe-110726"},
@@ -483,9 +561,9 @@ document.getElementById("feed").innerHTML=F.map(p=>`<article class="post">
  <blockquote>${p.t}</blockquote>
  <footer><span>${p.d}</span><span><a href="https://x.com/${p.h.slice(1)}" target="_blank" rel="noopener">Profil X</a> · <a href="${p.s}" target="_blank" rel="noopener">Source</a></span></footer></article>`).join("");
 
-const A=[["MLP","Marine Le Pen","MLP_officiel",C.LP,"3 049 955 abonnés"],["JLM","Jean-Luc Mélenchon","JLMelenchon",C.JLM,"2 732 871 abonnés"],
- ["JB","Jordan Bardella","J_Bardella",C.JB,"Président du RN"],["EP","Édouard Philippe","EPhilippe_LH",C.EP,"Horizons"],
- ["RG","Raphaël Glucksmann","rglucks1",C.RG,"Place publique"],["DL","David Lisnard","davidlisnard",C.DL,"Nouvelle Énergie"],
+const A=[["MLP","Marine Le Pen","MLP_officiel",C.LP,"3 051 077 abonnés"],["JLM","Jean-Luc Mélenchon","JLMelenchon",C.JLM,"2 756 061 abonnés"],
+ ["DL","David Lisnard","davidlisnard",C.DL,"238 233 abonnés"],["JB","Jordan Bardella","J_Bardella",C.JB,"Président du RN"],
+ ["EP","Édouard Philippe","EPhilippe_LH",C.EP,"Horizons"],["RG","Raphaël Glucksmann","rglucks1",C.RG,"Place publique"],
  ["BR","Bruno Retailleau","BrunoRetailleau",C.BR,"Les Républicains"],["GA","Gabriel Attal","GabrielAttal",C.GA,"Renaissance"],
  ["EZ","Éric Zemmour","ZemmourEric",C.EZ,"Reconquête"],["MT","Marine Tondelier","marinetondelier",C.MT,"Les Écologistes"]];
 document.getElementById("accounts").innerHTML=A.map(a=>`<a class="acc" href="https://x.com/${a[2]}" target="_blank" rel="noopener"><div class="avatar" style="background:${a[3]}">${a[0]}</div><div><b>${a[1]}</b><small>@${a[2]} · ${a[4]}</small></div></a>`).join("");
